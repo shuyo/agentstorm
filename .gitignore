@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+# Runtime session store (per-run brainstorm transcripts/results -- not source)
+.sessions/
+# Local editor / OS / tooling cruft
+.claude/
+.DS_Store
+*.log
